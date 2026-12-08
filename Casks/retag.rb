@@ -1,6 +1,6 @@
 cask "retag" do
-  version "3.1"
-  sha256 "fdd6dd63a4167b106cbca86527013b3e36933661a97697e83b98b63aed6ebee6"
+  version "3.2"
+  sha256 "52c8061f68a6a65ccd85ee9d1e30debd50ee031f46e4a455e01137a542aa7ff7"
 
   url "https://github.com/popshia/ReTag/releases/download/v#{version}/ReTag-#{version}.dmg"
   name "ReTag"
