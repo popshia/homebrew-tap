@@ -1,6 +1,6 @@
 cask "sleeve" do
-  version "4.0"
-  sha256 "29c01314c1bd1520c9f24c0969192ee320b5920363316cc6a873e32305911222"
+  version "4.0.1"
+  sha256 "0a7ca64451205465fffe5d278d223c094c0c6fe8dfbacef40753201eab0abb15"
 
   url "https://github.com/popshia/Sleeve/releases/download/v#{version}/Sleeve-#{version}.dmg"
   name "Sleeve"
